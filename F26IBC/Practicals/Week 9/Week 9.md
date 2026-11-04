@@ -1,3 +1,4 @@
+```R
 #Directory
 data_dir <- "C:/Users/VivaA/2214/IntroBiolComp-2026/R/DataFiles/Saavedra2013/"
 
@@ -112,3 +113,4 @@ write.csv(
   file = file.path(data_dir, "leaf_area_results.csv"),
   row.names = FALSE
 head(results)
+```
